@@ -82,7 +82,7 @@ static void help(void)
   uputs("  ps              list processes\n");
   uputs("  sleep TICKS     pause this shell for timer ticks\n");
   uputs("  uptime          print elapsed timer ticks\n");
-  uputs("  ppid            print parent process id");
+  uputs("  ppid            print parent process id\n");
   uputs("\nShell:\n");
   uputs("  echo TEXT       print text\n");
   uputs("  hello [NAME]    run the C hello example\n");
